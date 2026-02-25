@@ -1,0 +1,6 @@
+{
+  "name": "docker-ec2-app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {}
+}
